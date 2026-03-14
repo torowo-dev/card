@@ -1,0 +1,216 @@
+/* 한 줄 소개: 코딩의 바이브를 느끼며, 풀스택으로 세상을 연결합니다 ✨ */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --bg-dark: #0f0f12;
+    --bg-card: #1a1a20;
+    --accent: #ff6b6b;
+    --accent-soft: #ff9a8b;
+    --accent-glow: rgba(255, 107, 107, 0.3);
+    --text-primary: #f5f5f7;
+    --text-secondary: #a1a1aa;
+    --border: rgba(255, 255, 255, 0.08);
+    --gradient: linear-gradient(135deg, #ff6b6b 0%, #ff9a8b 50%, #ffc3a0 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Noto Sans KR', sans-serif;
+    background: var(--bg-dark);
+    background-image: 
+        radial-gradient(ellipse 80% 50% at 50% -20%, var(--accent-glow), transparent),
+        radial-gradient(ellipse 60% 40% at 100% 100%, rgba(255, 154, 139, 0.15), transparent);
+    padding: 24px;
+}
+
+.card-container {
+    perspective: 1000px;
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card:hover {
+    transform: rotateY(-5deg) rotateX(2deg);
+}
+
+.card-inner {
+    background: var(--bg-card);
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 
+        0 25px 50px -12px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+
+.character-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    background: linear-gradient(180deg, rgba(255, 107, 107, 0.08) 0%, transparent 60%);
+    overflow: hidden;
+}
+
+.character {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.character-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient);
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-text {
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+
+.info {
+    padding: 32px 28px;
+}
+
+.name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.job {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 16px;
+    letter-spacing: 0.02em;
+}
+
+.tagline {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 24px;
+    font-weight: 400;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.contact-item:hover {
+    background: rgba(255, 107, 107, 0.08);
+    border-color: rgba(255, 107, 107, 0.2);
+}
+
+.contact-item .icon {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.btn-linkedin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    margin-top: 4px;
+    background: #0a66c2;
+    border-radius: 12px;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-linkedin:hover {
+    background: #004182;
+    transform: translateY(-1px);
+}
+
+.btn-youtube {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    margin-top: 4px;
+    background: #ff0000;
+    border-radius: 12px;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-youtube:hover {
+    background: #cc0000;
+    transform: translateY(-1px);
+}
+
+.youtube-icon {
+    font-size: 0.85rem;
+}
+
+.linkedin-icon {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* 반응형 */
+@media (max-width: 480px) {
+    .info {
+        padding: 24px 20px;
+    }
+    .name {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="blazer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a237e"/>
+      <stop offset="100%" style="stop-color:#0d1440"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8eaf6"/>
+      <stop offset="100%" style="stop-color:#c5cae9"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#37474f"/>
+      <stop offset="100%" style="stop-color:#263238"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="100%" style="stop-color:#e53935"/>
+    </linearGradient>
+  </defs>
+  <!-- ???? -->
+  <path d="M35 165 L38 115 Q42 95 65 90 L135 90 Q158 95 162 115 L165 165 Z" fill="url(#blazer)"/>
+  <path d="M95 90 L105 90 L105 165 L95 165 Z" fill="url(#blazer)"/>
+  <!-- ?? ?? & ??? -->
+  <path d="M75 92 L100 105 L125 92 L120 165 L80 165 Z" fill="url(#shirt)"/>
+  <path d="M98 105 L102 105 L102 158 L98 158 Z" fill="url(#tie)"/>
+  <path d="M97 158 L103 158 L100 165 Z" fill="url(#tie)"/>
+  <!-- ?? -->
+  <circle cx="100" cy="78" r="48" fill="#e8d5c4" stroke="#d4c4b0" stroke-width="1.5"/>
+  <!-- ?? (??? ??) -->
+  <path d="M58 55 Q55 75 58 95 Q62 108 100 108 Q138 108 142 95 Q145 75 142 55 Q138 38 100 35 Q62 38 58 55 Z" fill="url(#hair)"/>
+  <!-- ? (??? ??) -->
+  <path d="M78 72 L88 76 L78 80 Z" fill="#2d2d2d"/>
+  <path d="M122 72 L112 76 L122 80 Z" fill="#2d2d2d"/>
+  <!-- ?? (??? ??) -->
+  <path d="M85 92 Q100 102 115 92" fill="none" stroke="#b8956e" stroke-width="2" stroke-linecap="round"/>
+  <!-- ?? -->
+  <path d="M70 95 Q100 115 130 95" fill="none" stroke="#d4c4b0" stroke-width="1" opacity="0.6"/>
+</svg>
